@@ -118,8 +118,8 @@ export default function ProjectsPage() {
 
       {projects.length === 0 ? (
         <div className="mt-16 text-center text-text-secondary">
-          No repositories tagged <code className="text-text-primary">opensource</code> yet. Add the topic to any repo to
-          surface it here.
+          No repositories tagged <code className="text-text-primary">opensource</code> or{" "}
+          <code className="text-text-primary">open-source</code> yet. Add either topic to any repo to surface it here.
         </div>
       ) : null}
 
@@ -128,8 +128,9 @@ export default function ProjectsPage() {
           <h3 className="font-display text-2xl text-text-primary">Have something to ship?</h3>
           <p className="mt-2 max-w-xl text-text-secondary">
             Submit a pull request to any FreeOps Tool repository or propose a new project in community channels. Once the
-            <code className="mx-1 rounded bg-elevated px-2 py-0.5 text-xs">opensource</code> topic is added, it will appear
-            automatically after the next sync.
+            <code className="mx-1 rounded bg-elevated px-2 py-0.5 text-xs">opensource</code> or{" "}
+            <code className="mx-1 rounded bg-elevated px-2 py-0.5 text-xs">open-source</code> topic is added, it will
+            appear automatically after the next sync.
           </p>
         </div>
         <a
