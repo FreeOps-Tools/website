@@ -113,13 +113,15 @@ async function fetchContributorsForRepo(repo: string): Promise<Contributor[]> {
     });
     return res.data as any[];
   });
-  return list.map((u: any) => ({
-    id: u.id,
-    login: u.login,
-    avatar_url: u.avatar_url,
-    html_url: u.html_url,
-    contributions: u.contributions
-  }));
+  return list
+    .filter((user: any) => !user.login?.toLowerCase().endsWith("[bot]"))
+    .map((u: any) => ({
+      id: u.id,
+      login: u.login,
+      avatar_url: u.avatar_url,
+      html_url: u.html_url,
+      contributions: u.contributions
+    }));
 }
 
 async function hydrateUsers(users: Contributor[]): Promise<Contributor[]> {
