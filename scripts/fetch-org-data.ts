@@ -38,7 +38,17 @@ type Contributor = {
 
 const ORG = process.env.ORG || process.env.GITHUB_ORG;
 const TOKEN = process.env.GITHUB_TOKEN;
-const TOPIC = process.env.TOPIC || "opensource";
+const configuredTopics = (process.env.TOPIC || "opensource,open-source")
+  .split(",")
+  .map((topic) => topic.trim().toLowerCase())
+  .filter(Boolean);
+const TOPICS = Array.from(
+  new Set(
+    configuredTopics.flatMap((topic) =>
+      topic === "opensource" || topic === "open-source" ? ["opensource", "open-source"] : [topic]
+    )
+  )
+);
 
 if (!ORG) {
   console.error("Missing ORG env. Set ORG or GITHUB_ORG to your GitHub organization.");
@@ -75,7 +85,9 @@ async function fetchOrgRepos(): Promise<Project[]> {
     return res.data as any[];
   });
 
-  const filtered = repos.filter((r: any) => (r.topics || []).includes(TOPIC));
+  const filtered = repos.filter((r: any) =>
+    (r.topics || []).some((topic: string) => TOPICS.includes(topic.toLowerCase()))
+  );
 
   return filtered.map((r: any) => ({
     id: r.id,
@@ -138,7 +150,7 @@ async function hydrateUsers(users: Contributor[]): Promise<Contributor[]> {
 }
 
 async function main() {
-  console.log(`Fetching repos for org=${ORG} topic=${TOPIC}`);
+  console.log(`Fetching repos for org=${ORG} topics=${TOPICS.join(",")}`);
   const projects = await fetchOrgRepos();
   console.log(`Found ${projects.length} tagged repositories`);
 

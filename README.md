@@ -27,7 +27,7 @@ A modern static site showcasing FreeOps open-source projects and contributors, w
 - Set your GitHub org via env:
   - Local: add to `.env.local` (see below) or `export ORG=your-org && export GITHUB_TOKEN=ghp_xxx`
   - GitHub Actions: set `GITHUB_TOKEN` secret (default provided) and optional `GITHUB_ORG` repo/organization variable.
-- Repositories must include the topic `opensource` to appear. You can change this topic via `TOPIC` env.
+- Repositories with the `opensource` or `open-source` topic appear automatically. Set `TOPIC` to a comma-separated list of topics to use a different filter.
 
 ### Local `.env.local`
 
@@ -35,7 +35,7 @@ Create `.env.local` (git-ignored) with:
 
 ```sh
 ORG=your-org
-TOPIC=opensource
+TOPIC=opensource,open-source
 GITHUB_TOKEN=ghp_xxx
 ```
 
@@ -44,7 +44,7 @@ GITHUB_TOKEN=ghp_xxx
 - Run locally:
 
   ```sh
-  ORG=your-org TOPIC=opensource GITHUB_TOKEN=ghp_xxx npm run fetch:data
+  ORG=your-org TOPIC=opensource,open-source GITHUB_TOKEN=ghp_xxx npm run fetch:data
 
   ```sh
 - This writes JSON under `public/data`, which the UI consumes.
@@ -52,7 +52,7 @@ GITHUB_TOKEN=ghp_xxx
 ## Automation
 
 - The workflow `.github/workflows/sync.yml` runs nightly and on manual dispatch to:
-  - Fetch repos with the `opensource` topic
+  - Fetch repos with either the `opensource` or `open-source` topic
   - Aggregate contributors
   - Commit updated JSON when changed
   - Redeploy the site

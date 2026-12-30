@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       topic:
-        description: 'Repo topic to include'
+        description: 'Comma-separated repository topics to include'
         required: false
-        default: 'opensource'
+        default: 'opensource,open-source'
   schedule:
     - cron: '0 3 * * *'
 
@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       ORG: ${{ vars.GITHUB_ORG || github.repository_owner }}
-      TOPIC: ${{ inputs.topic || 'opensource' }}
+      TOPIC: ${{ inputs.topic || 'opensource,open-source' }}
       # Prefer a custom PAT secret (FREEOPS_TOKEN). Fallback to default GITHUB_TOKEN if not set.
       GITHUB_TOKEN: ${{ secrets.FREEOPS_TOKEN || secrets.GITHUB_TOKEN }}
     steps:
