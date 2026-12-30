@@ -113,18 +113,31 @@ async function fetchContributorsForRepo(repo: string): Promise<Contributor[]> {
     });
     return res.data as any[];
   });
-  return list.map((u: any) => ({
-    id: u.id,
-    login: u.login,
-    avatar_url: u.avatar_url,
-    html_url: u.html_url,
-    contributions: u.contributions
-  }));
+  return list
+    .filter((user: any) => !user.login?.toLowerCase().endsWith("[bot]"))
+    .map((u: any) => ({
+      id: u.id,
+      login: u.login,
+      avatar_url: u.avatar_url,
+      html_url: u.html_url,
+      contributions: u.contributions
+    }));
 }
 
 async function hydrateUsers(users: Contributor[]): Promise<Contributor[]> {
   const uniqueById = new Map<number, Contributor>();
-  users.forEach((u) => uniqueById.set(u.id, u));
+  users.forEach((user) => {
+    const existing = uniqueById.get(user.id);
+    uniqueById.set(
+      user.id,
+      existing
+        ? {
+            ...existing,
+            contributions: (existing.contributions ?? 0) + (user.contributions ?? 0)
+          }
+        : user
+    );
+  });
   const all = Array.from(uniqueById.values());
   const hydrated: Contributor[] = [];
   // rate-friendly: batch with limited concurrency
