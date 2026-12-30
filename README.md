@@ -54,5 +54,4 @@ GITHUB_TOKEN=ghp_xxx
 - The workflow `.github/workflows/sync.yml` runs nightly and on manual dispatch to:
   - Fetch repos with either the `opensource` or `open-source` topic
   - Aggregate contributors
-  - Commit updated JSON when changed
-  - Redeploy the site
+  - Push updated JSON when changed, triggering the connected Netlify deployment
