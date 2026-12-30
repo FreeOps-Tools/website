@@ -51,8 +51,8 @@ export default function ContributorsPage() {
       <section className="mt-12">
         <h2 className="font-display text-2xl text-text-primary">Top contributors</h2>
         <p className="mt-2 text-text-secondary">
-          Sorted by total contributions across tagged repositories. Counts include commits, PRs, and issues as reported by
-          GitHub.
+          Sorted by GitHub-reported commit counts summed across tagged repositories. Pull requests and issues are not
+          included.
         </p>
         <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {sortedContributors.map((person) => (
