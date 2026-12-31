@@ -28,7 +28,7 @@ export default function Footer() {
             </a>
             <span className="text-border">•</span>
             <a
-              href="https://discord.gg/"
+              href="https://discord.gg/Q6cH6pr2N6"
               target="_blank"
               rel="noopener noreferrer"
               className="transition hover:text-text-primary"

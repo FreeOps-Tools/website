@@ -30,7 +30,7 @@ export default function Navbar() {
             </Link>
           ))}
           <a
-            href="https://discord.gg/"
+            href="https://discord.gg/Q6cH6pr2N6"
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-full border border-accent-primary/40 px-4 py-2 font-medium text-text-primary transition hover:border-accent-primary"
@@ -79,7 +79,7 @@ export default function Navbar() {
             </Link>
           ))}
           <a
-            href="https://discord.gg/"
+            href="https://discord.gg/Q6cH6pr2N6"
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setIsOpen(false)}
