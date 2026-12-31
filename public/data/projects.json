@@ -3,7 +3,7 @@
     {
       "id": 612259171,
       "name": "LogIQ",
-      "description": "LogIQ is an open-source web analysing tool.",
+      "description": "An experimental OpenTelemetry-based GenAI trace explorer for inspecting service traces, timing, errors, model details, and token usage. See the repository README for prototype limitations.",
       "html_url": "https://github.com/FreeOps-Tools/LogIQ",
       "homepage": "https://logiq.netlify.app",
       "stargazers_count": 11,
@@ -30,7 +30,7 @@
     {
       "id": 622227647,
       "name": "api",
-      "description": "LogIQ API",
+      "description": "The LogIQ backend: accepts OTLP/HTTP JSON traces and provides a read API. It is an in-memory prototype, not a production telemetry backend.",
       "html_url": "https://github.com/FreeOps-Tools/api",
       "homepage": "https://logiqapi.onrender.com",
       "stargazers_count": 1,
@@ -48,7 +48,7 @@
     {
       "id": 628278761,
       "name": "CLI",
-      "description": "LogIQ CLI Tool",
+      "description": "A command-line companion to LogIQ. The repository currently has minimal usage documentation.",
       "html_url": "https://github.com/FreeOps-Tools/CLI",
       "homepage": "",
       "stargazers_count": 0,
@@ -66,7 +66,7 @@
     {
       "id": 688688957,
       "name": "postpilot",
-      "description": "PostPilot - Open Source Social Media Posting App",
+      "description": "A social media publishing app for composing and posting content to LinkedIn, X, Facebook, Instagram, and TikTok, with OAuth, media support, and platform-specific validation.",
       "html_url": "https://github.com/FreeOps-Tools/postpilot",
       "homepage": "",
       "stargazers_count": 20,
@@ -84,7 +84,7 @@
     {
       "id": 1093416506,
       "name": "website",
-      "description": "Our website",
+      "description": "The FreeOps community website for discovering open-source projects and contributors, with project data synced from GitHub.",
       "html_url": "https://github.com/FreeOps-Tools/website",
       "homepage": "https://freeops.netlify.app",
       "stargazers_count": 1,
@@ -101,7 +101,7 @@
     {
       "id": 1097705063,
       "name": "awesome-devops-infra",
-      "description": "The ultimate, real-world IaC template library for DevOps engineers; simple, production-ready, copy-and-paste deployable.",
+      "description": "A curated collection of copy-and-paste Infrastructure-as-Code templates for DevOps engineers.",
       "html_url": "https://github.com/FreeOps-Tools/awesome-devops-infra",
       "homepage": "",
       "stargazers_count": 0,

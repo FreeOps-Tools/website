@@ -49,6 +49,20 @@ const TOPICS = Array.from(
     )
   )
 );
+const PROJECT_DESCRIPTIONS: Record<string, string> = {
+  LogIQ:
+    "An experimental OpenTelemetry-based GenAI trace explorer for inspecting service traces, timing, errors, model details, and token usage. See the repository README for prototype limitations.",
+  api:
+    "The LogIQ backend: accepts OTLP/HTTP JSON traces and provides a read API. It is an in-memory prototype, not a production telemetry backend.",
+  CLI:
+    "A command-line companion to LogIQ. The repository currently has minimal usage documentation.",
+  postpilot:
+    "A social media publishing app for composing and posting content to LinkedIn, X, Facebook, Instagram, and TikTok, with OAuth, media support, and platform-specific validation.",
+  website:
+    "The FreeOps community website for discovering open-source projects and contributors, with project data synced from GitHub.",
+  "awesome-devops-infra":
+    "A curated collection of copy-and-paste Infrastructure-as-Code templates for DevOps engineers."
+};
 
 if (!ORG) {
   console.error("Missing ORG env. Set ORG or GITHUB_ORG to your GitHub organization.");
@@ -92,7 +106,7 @@ async function fetchOrgRepos(): Promise<Project[]> {
   return filtered.map((r: any) => ({
     id: r.id,
     name: r.name,
-    description: r.description,
+    description: PROJECT_DESCRIPTIONS[r.name] ?? r.description,
     html_url: r.html_url,
     homepage: r.homepage,
     stargazers_count: r.stargazers_count,

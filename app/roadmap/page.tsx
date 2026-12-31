@@ -111,7 +111,7 @@ export default function RoadmapPage() {
             Start a discussion
           </a>
           <a
-            href="https://github.com/FreeOps-Tools"
+            href="https://github.com/orgs/FreeOps-Tools/repositories"
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-full border border-accent-primary/50 px-6 py-3 text-sm font-semibold text-text-primary transition hover:border-accent-primary"
