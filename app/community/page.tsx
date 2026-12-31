@@ -47,7 +47,8 @@ export default function CommunityPage() {
           <p className="text-xs uppercase tracking-[0.35em] text-text-secondary">Community</p>
           <h1 className="mt-3 font-display text-4xl md:text-5xl">Welcome to FreeOps Tool</h1>
           <p className="mt-3 max-w-2xl text-text-secondary">
-            Connect with DevOps practitioners, share your work, and help define the roadmap for open infrastructure tooling.
+            Connect with builders, share what you are working on, and help shape useful open tools across different
+            areas.
           </p>
         </div>
         <div className="rounded-3xl border border-border/70 px-6 py-5 text-sm text-text-secondary">
@@ -108,7 +109,7 @@ export default function CommunityPage() {
       <section className="mt-16 glass rounded-3xl px-8 py-12 text-center">
         <h2 className="font-display text-3xl text-text-primary">Ready to collaborate?</h2>
         <p className="mt-3 text-text-secondary">
-          Introduce yourself, share what you’re building, and let’s ship the next generation of open DevOps tools together.
+          Introduce yourself, share what you’re building, and help us make practical tools that are open to everyone.
         </p>
         <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
           <a

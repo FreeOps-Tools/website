@@ -1,6 +1,6 @@
 # FreeOps Tool Website
 
-A modern static site showcasing FreeOps open-source projects and contributors, with automated data sync from our GitHub organization.
+FreeOps is an open-source community building practical tools for everyone. This website showcases our projects and contributors, with automated data sync from GitHub.
 
 ## Quick start
 

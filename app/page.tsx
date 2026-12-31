@@ -35,11 +35,11 @@ export default function HomePage() {
             FreeOps Community
           </span>
           <h1 className="text-balance font-display text-5xl leading-[1.05] tracking-tight md:text-7xl">
-            Building Free DevOps for Everyone
+            Building Open Tools for Everyone
           </h1>
           <p className="text-balance max-w-3xl text-lg text-text-secondary md:text-xl">
-            Discover production-ready open infrastructure crafted in the open. Browse our projects, celebrate
-            contributors, and join the movement.
+            Discover practical, community-built tools for real-world needs—from observability and infrastructure to
+            social publishing and more. Explore our projects, celebrate contributors, and join the community.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link
