@@ -9,13 +9,15 @@ FreeOps is an open-source community building practical tools for everyone. This 
    ```sh
    npm install
 
-   ```sh
+   ```
+
 2. Development
 
    ```sh
    npm run dev
 
-   ```sh
+   ```
+
 3. Build
 
    ```sh
@@ -46,7 +48,8 @@ GITHUB_TOKEN=ghp_xxx
   ```sh
   ORG=your-org TOPIC=opensource,open-source GITHUB_TOKEN=ghp_xxx npm run fetch:data
 
-  ```sh
+  ```
+  
 - This writes JSON under `public/data`, which the UI consumes.
 
 ## Automation
