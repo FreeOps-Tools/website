@@ -38,7 +38,7 @@ export default function HomePage() {
             Building Open Tools for Everyone
           </h1>
           <p className="text-balance max-w-3xl text-lg text-text-secondary md:text-xl">
-            Discover practical, community-built tools for real-world needs—from observability and infrastructure to
+            Discover practical, community-built tools for real-world needs, from observability and infrastructure to
             social publishing and more. Explore our projects, celebrate contributors, and join the community.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
