@@ -5,8 +5,33 @@ import Footer from "../components/Footer";
 import { ThemeProvider } from "../components/theme-provider";
 
 export const metadata: Metadata = {
-  title: "FreeOps Tool",
-  description: "Open-source DevOps tools by the FreeOps community"
+  metadataBase: new URL("https://freeops.netlify.app"),
+  title: "FreeOps | Open tools for everyone",
+  description:
+    "FreeOps is an open-source community building practical tools for everyone, from observability and infrastructure to social publishing and more.",
+  openGraph: {
+    type: "website",
+    url: "https://freeops.netlify.app",
+    siteName: "FreeOps",
+    title: "FreeOps | Open tools for everyone",
+    description:
+      "Discover community-built open-source tools for real-world needs, spanning observability, infrastructure, social publishing, and more.",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "FreeOps — Open tools for everyone"
+      }
+    ]
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "FreeOps | Open tools for everyone",
+    description:
+      "Discover community-built open-source tools for real-world needs, spanning observability, infrastructure, social publishing, and more.",
+    images: ["/og-image.png"]
+  }
 };
 
 export default function RootLayout(props: { children: React.ReactNode }) {
