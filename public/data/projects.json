@@ -47,21 +47,19 @@
     },
     {
       "id": 628278761,
-      "name": "CLI",
-      "description": "A command-line companion to LogIQ. The repository currently has minimal usage documentation.",
-      "html_url": "https://github.com/FreeOps-Tools/CLI",
+      "name": "devdock",
+      "description": "DevDock is a local-first developer workspace and environment orchestrator written in Go.",
+      "html_url": "https://github.com/FreeOps-Tools/devdock",
       "homepage": "",
       "stargazers_count": 0,
       "open_issues_count": 0,
-      "updated_at": "2025-11-15T16:18:33Z",
+      "updated_at": "2026-12-31T16:01:41Z",
       "topics": [
         "cli",
-        "monitoring",
         "opensource",
-        "statuschecks",
         "tools"
       ],
-      "language": null
+      "language": "Go"
     },
     {
       "id": 688688957,
