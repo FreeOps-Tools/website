@@ -7,23 +7,18 @@
       "html_url": "https://github.com/FreeOps-Tools/LogIQ",
       "homepage": "https://logiq.netlify.app",
       "stargazers_count": 11,
-      "open_issues_count": 8,
-      "updated_at": "2026-12-30T00:04:05Z",
+      "open_issues_count": 2,
+      "updated_at": "2027-01-01T19:37:13Z",
       "topics": [
         "analysis",
-        "downtime-notifer",
         "hacktoberfest",
         "hacktoberfest-accepted",
         "hacktoberfest2023",
         "insights",
-        "logging",
-        "nodejs",
         "open-source",
         "opensource",
         "performance",
-        "reactjs",
-        "status-page",
-        "uptime-monitor"
+        "status-page"
       ],
       "language": "CSS"
     },
@@ -35,11 +30,10 @@
       "homepage": "https://logiqapi.onrender.com",
       "stargazers_count": 1,
       "open_issues_count": 6,
-      "updated_at": "2025-11-20T23:43:11Z",
+      "updated_at": "2027-01-01T19:37:45Z",
       "topics": [
         "api",
-        "freetools",
-        "nodejs",
+        "freeops",
         "open-source",
         "opensource"
       ],
@@ -53,9 +47,10 @@
       "homepage": "",
       "stargazers_count": 0,
       "open_issues_count": 0,
-      "updated_at": "2026-12-31T16:01:41Z",
+      "updated_at": "2027-01-01T19:36:19Z",
       "topics": [
         "cli",
+        "freeops",
         "opensource",
         "tools"
       ],
@@ -67,10 +62,11 @@
       "description": "A social media publishing app for composing and posting content to LinkedIn, X, Facebook, Instagram, and TikTok, with OAuth, media support, and platform-specific validation.",
       "html_url": "https://github.com/FreeOps-Tools/postpilot",
       "homepage": "",
-      "stargazers_count": 20,
+      "stargazers_count": 21,
       "open_issues_count": 0,
-      "updated_at": "2026-12-20T12:56:11Z",
+      "updated_at": "2027-01-02T06:54:10Z",
       "topics": [
+        "freeops",
         "open-source",
         "opensource",
         "socail-auth",
@@ -86,10 +82,11 @@
       "html_url": "https://github.com/FreeOps-Tools/website",
       "homepage": "https://freeops.netlify.app",
       "stargazers_count": 1,
-      "open_issues_count": 0,
-      "updated_at": "2026-11-12T11:45:07Z",
+      "open_issues_count": 4,
+      "updated_at": "2027-01-01T19:35:36Z",
       "topics": [
         "community",
+        "freeops",
         "open-source",
         "opensource",
         "website"
